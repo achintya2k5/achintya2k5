@@ -36,7 +36,7 @@ Focus on understanding interactions between components rather than treating them
 
 ---
 
-## 📬 Contact
+## 📬 Let's Connect
 
 <p>
 <a href="https://linkedin.com/in/achintya-sinha-b0308235a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/></a>
